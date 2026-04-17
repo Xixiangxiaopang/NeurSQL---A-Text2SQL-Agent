@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeurSQL - 自然语言 SQL 查询</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <h1>NeurSQL</h1>
+            <p>自然语言 SQL 查询助手</p>
+            <div class="header-buttons">
+                <button id="clearBtn" class="header-btn-text" title="清空对话">清空</button>
+                <button id="configBtn" class="header-btn-disabled" disabled title="配置服务器">配置</button>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <div class="chat-container" id="chatContainer">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="welcome-message">
+                        <h2>欢迎使用 NeurSQL</h2>
+                        <p>请输入自然语言查询数据，我将自动生成可执行的 SQL 查询。</p>
+                        <p>例如："查询所有用户的信息" 或 "统计每个月的新产品数量"</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="input-container">
+                <div class="input-wrapper">
+                    <textarea 
+                        id="queryInput" 
+                        placeholder="请输入您的问题..." 
+                        rows="1"
+                    ></textarea>
+                    <button id="sendBtn" class="send-btn">
+                        <svg viewBox="0 0 24 24" width="24" height="24">
+                            <path fill="currentColor" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="loading-overlay" id="loadingOverlay">
+            <div class="loading-spinner"></div>
+            <p>正在处理...</p>
+        </div>
+    </div>
+
+    <script src="/static/config.js"></script>
+    <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+﻿[project]
+name = "NeurSQL"
+version = "0.1.0"
+description = "NeurSQL - 本地优先的自然语言 SQL 查询代理"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "fastapi>=0.104.0",
+    "uvicorn[standard]>=0.24.0",
+    "click>=8.1.0",
+    "sqlalchemy>=2.0.0",
+    "lightrag-hku>=0.1.0",
+    "pydantic-settings>=2.0.0",
+    "pyyaml>=6.0",
+    "tabulate>=0.9.0",
+    "sqlparse>=0.4.4",
+    "loguru>=0.7.0",
+    "streamlit>=1.28.0",
+    "requests>=2.31.0",
+    "questionary>=1.10.0",
+    "langchain>=0.1.0",
+    "langchain-openai>=0.0.1",
+    "pandas>=2.0.0",
+    "altair>=5.0.0",
+]
+
+[project.optional-dependencies]
+web = ["streamlit>=1.28.0"]
+api = ["fastapi", "uvicorn"]
+dev = ["pytest>=7.0.0", "httpx>=0.24.0"]
+
+[project.scripts]
+NeurSQL = "NeurSQL.cli.main:cli"
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["NeurSQL*"]
+
+[tool.setuptools.data-files]
+"NeurSQL/data" = [
+    "NeurSQL/data/example.db",
+    "NeurSQL/data/lightrag_index/*"
+]

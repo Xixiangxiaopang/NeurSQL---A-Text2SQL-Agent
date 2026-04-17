@@ -1,0 +1,65 @@
+Metadata-Version: 2.4
+Name: NeurSQL
+Version: 0.1.0
+Summary: NeurSQL - 本地优先的自然语言 SQL 查询代理
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi>=0.104.0
+Requires-Dist: uvicorn[standard]>=0.24.0
+Requires-Dist: click>=8.1.0
+Requires-Dist: sqlalchemy>=2.0.0
+Requires-Dist: lightrag-hku>=0.1.0
+Requires-Dist: pydantic-settings>=2.0.0
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: tabulate>=0.9.0
+Requires-Dist: sqlparse>=0.4.4
+Requires-Dist: loguru>=0.7.0
+Requires-Dist: streamlit>=1.28.0
+Requires-Dist: requests>=2.31.0
+Requires-Dist: questionary>=1.10.0
+Requires-Dist: langchain>=0.1.0
+Requires-Dist: langchain-openai>=0.0.1
+Requires-Dist: pandas>=2.0.0
+Requires-Dist: altair>=5.0.0
+Provides-Extra: web
+Requires-Dist: streamlit>=1.28.0; extra == "web"
+Provides-Extra: api
+Requires-Dist: fastapi; extra == "api"
+Requires-Dist: uvicorn; extra == "api"
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0.0; extra == "dev"
+Requires-Dist: httpx>=0.24.0; extra == "dev"
+
+# NeurSQL
+
+NeurSQL 是一个开源的、本地优先的自然语言 SQL 查询代理，集成 LightRAG 作为知识增强引擎。
+
+## 安装
+
+```bash
+pip install -e ".[api,web]"
+```
+
+## 快速开始
+
+```bash
+# 交互式配置
+NeurSQL config
+
+# 启动 API 服务
+NeurSQL api
+
+# 启动 Web UI
+NeurSQL web
+
+# CLI 查询
+NeurSQL "查询上个月销售额"
+```
+
+## 功能特性
+
+- 自然语言转 SQL 查询
+- 多数据库管理（MySQL/PostgreSQL/SQLite）
+- LightRAG 图增强检索
+- CLI、REST API 和 Web UI 多种使用方式
+- 本地优先，开箱即用

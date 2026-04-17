@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="b37b3efb-cc41-4e5a-87f3-eba804f5abd9" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/api/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/api/dependencies.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/api/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/cli/config_wizard.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/cli/db_commands.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/cli/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/cli/rag_commands.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/config/default_config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/config/settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/agent/action_executor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/agent/prompts.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/agent/react_agent.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/analytics/anomaly_detector.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/analytics/insight_generator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/analytics/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/analytics/report_builder.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/analytics/trend_analyzer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/analytics/visualization_advisor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/cache/cache_storage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/cache/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/cache/query_cache.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/database_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/exceptions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/executor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/fewshot/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/fewshot/example_store.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/fewshot/manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/fewshot/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/planner/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/planner/query_planner.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/planner/result_merger.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/planner/step_executor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/rag/business_knowledge.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/rag/client.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/rag/context_builder.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/rag/schema_parser.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/safety.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/schema_linker/embedding_matcher.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/schema_linker/keyword_extractor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/schema_linker/linker.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/schema_linker/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/session/context_processor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/session/question_rewriter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/session/session_manager.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/skills/analytics_skill.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/skills/base.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/skills/chat_skill.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/skills/intent_classifier.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/skills/multi_step_skill.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/skills/skill_router.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/skills/sql_query_skill.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/sql_fixer/error_analyzer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/sql_fixer/retry_policy.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/sql_fixer/schema_matcher.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/sql_fixer/sql_corrector.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/sql_generator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/structured/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/structured/generator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/structured/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/ux/execution_previewer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/ux/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/ux/query_suggester.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/ux/result_explainer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/validator/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/validator/rules.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/core/validator/sql_validator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/NeurSQL/web/streamlit_app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/app.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/server.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/styles.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/build_example_index.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/run_api.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/run_web.sh" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="FastAPI main" />
+        <option value="FastAPI test_main" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Xixiangxiaopang"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:Xixiangxiaopang/NeurSQL---A-Text2SQL-Agent.git",
+    "accountId": "ea98c6cd-9f2d-45be-a52c-827ae963c6df"
+  }
+}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3BWBR5owIngmtOCtcEsIstnUyTy" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "FastAPI.NeurSQL.executor": "Run",
+    "FastAPI.Sqlight.executor": "Run",
+    "HTTP 请求.test_main | #2.executor": "Run",
+    "Python 测试.test_app.TestDatabasesEndpoint 的 Python 测试.executor": "Run",
+    "Python 测试.test_app.TestHealthEndpoint 的 Python 测试.executor": "Run",
+    "Python 测试.test_app.TestHealthEndpoint.test_health_check 的 Python 测试.executor": "Run",
+    "Python 测试.test_app.TestQueryEndpoint 的 Python 测试.executor": "Run",
+    "Python 测试.test_context_builder.TestContextBuilder 的 Python 测试.executor": "Run",
+    "Python 测试.test_database_manager.TestDatabaseManager 的 Python 测试.executor": "Run",
+    "Python 测试.test_database_manager.TestExceptions 的 Python 测试.executor": "Run",
+    "Python 测试.test_database_manager.TestSafety 的 Python 测试.executor": "Run",
+    "Python 测试.test_query.TestQueryIntegration 的 Python 测试.executor": "Run",
+    "Python.test_rag_performance_simple.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "E:/pythonProgram/Sqlight/sqlight/api/app.py",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Python.test_rag_performance_simple">
+    <configuration name="test_main | #2" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/test_main.http" executionIdentifier="#2" index="2" runType="运行单个请求">
+      <method v="2" />
+    </configuration>
+    <configuration name="test_rag_performance_simple" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="NeurSQL" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/tests/test_rag" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/tests/test_rag/test_rag_performance_simple.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="NeurSQL" type="Python.FastAPI">
+      <option name="file" value="E:\pythonProgram\NeurSQL\NeurSQL\api\app.py" />
+      <module name="NeurSQL" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="$PROJECT_DIR$/.venv1/Scripts/python.exe" />
+      <option name="SDK_NAME" value="Python 3.12 (NeurSQL)" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <method v="2" />
+    </configuration>
+    <configuration name="test_context_builder.TestContextBuilder 的 Python 测试" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="Sqlight" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/tests/test_rag" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;test_context_builder.TestContextBuilder&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="test_database_manager.TestExceptions 的 Python 测试" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="Sqlight" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/tests/test_core" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;test_database_manager.TestExceptions&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="test_query.TestQueryIntegration 的 Python 测试" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="Sqlight" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/tests/test_integration" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;test_query.TestQueryIntegration&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <list>
+      <item itemvalue="FastAPI.NeurSQL" />
+      <item itemvalue="HTTP 请求.test_main | #2" />
+      <item itemvalue="Python.test_rag_performance_simple" />
+      <item itemvalue="Python 测试.test_context_builder.TestContextBuilder 的 Python 测试" />
+      <item itemvalue="Python 测试.test_database_manager.TestExceptions 的 Python 测试" />
+      <item itemvalue="Python 测试.test_query.TestQueryIntegration 的 Python 测试" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.test_rag_performance_simple" />
+        <item itemvalue="HTTP 请求.test_main | #2" />
+        <item itemvalue="Python 测试.test_query.TestQueryIntegration 的 Python 测试" />
+        <item itemvalue="Python 测试.test_context_builder.TestContextBuilder 的 Python 测试" />
+        <item itemvalue="Python 测试.test_database_manager.TestExceptions 的 Python 测试" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-e768b9ed790e-JavaScript-PY-243.21565.199" />
+        <option value="bundled-python-sdk-cab1f2013843-4ae2d6a61b08-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-243.21565.199" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="b37b3efb-cc41-4e5a-87f3-eba804f5abd9" name="更改" comment="" />
+      <created>1774594934873</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1774594934873</updated>
+      <workItem from="1774594936206" duration="55218000" />
+      <workItem from="1775118929969" duration="844000" />
+      <workItem from="1775124569390" duration="6554000" />
+      <workItem from="1775221879963" duration="1619000" />
+      <workItem from="1775659978341" duration="50160000" />
+      <workItem from="1776315288626" duration="4293000" />
+      <workItem from="1776319839923" duration="12100000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/tests/test_api/test_app.py</url>
+          <line>28</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Sqlight$.coverage" NAME=" 覆盖结果" MODIFIED="1774668304112" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/tests/test_integration" />
+    <SUITE FILE_PATH="coverage/Sqlight$Sqlight.coverage" NAME="Sqlight 覆盖结果" MODIFIED="1776149763678" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
+    <SUITE FILE_PATH="coverage/NeurSQL$NeurSQL.coverage" NAME="NeurSQL 覆盖结果" MODIFIED="1776346944979" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="" />
+    <SUITE FILE_PATH="coverage/NeurSQL$test_rag_performance_simple.coverage" NAME="test_rag_performance_simple 覆盖结果" MODIFIED="1776405550123" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/tests/test_rag" />
+  </component>
+</project>
